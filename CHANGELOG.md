@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.4](https://github.com/remarkablemark/texsvg/compare/v4.0.3...v4.0.4) (2026-12-12)
+
+
+### Build System
+
+* **deps:** bump yargs from 18.2.0 to 18.2.1 ([#1242](https://github.com/remarkablemark/texsvg/issues/1242)) ([1d3c05b](https://github.com/remarkablemark/texsvg/commit/1d3c05b82fe0f0ee7e1ee79205fcc0710a3f6d4d))
+
 ## [4.0.3](https://github.com/remarkablemark/texsvg/compare/v4.0.2...v4.0.3) (2026-10-14)
 
 ### Build System
